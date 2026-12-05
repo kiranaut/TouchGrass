@@ -1,4 +1,4 @@
-@extends('layouts.alamku')
+@extends('layouts.touchgrass')
 @section('title', 'Tambah Kunjungan')
 
 @section('content')
